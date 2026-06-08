@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suraj Naik | Strategic Technical Program Manager</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+line-height:1.6;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 24px;
+}
+
+header{
+background:#0f172a;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+font-size:24px;
+font-weight:800;
+}
+
+.nav-links{
+display:flex;
+gap:24px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+padding:100px 0;
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+}
+
+.hero-content{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.hero h1{
+font-size:56px;
+font-weight:800;
+margin-bottom:10px;
+}
+
+.hero h2{
+font-size:28px;
+color:#cbd5e1;
+margin-bottom:20px;
+}
+
+.tagline{
+font-size:24px;
+font-weight:600;
+color:#93c5fd;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:18px;
+max-width:700px;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 26px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.primary{
+background:#2563eb;
+color:white;
+}
+
+.secondary{
+background:white;
+color:#0f172a;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.hero-card{
+background:white;
+color:#0f172a;
+padding:30px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.hero-card h3{
+margin-bottom:20px;
+}
+
+.hero-card li{
+margin-bottom:12px;
+}
+
+section{
+padding:90px 0;
+}
+
+.section-title{
+font-size:40px;
+font-weight:800;
+text-align:center;
+margin-bottom:60px;
+color:#0f172a;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:16px;
+box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:20px;
+}
+
+.skill{
+background:#dbeafe;
+padding:10px 16px;
+border-radius:25px;
+font-weight:600;
+color:#1e40af;
+}
+
+.metrics{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.metric-card{
+background:white;
+padding:35px;
+border-radius:16px;
+text-align:center;
+box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.metric-number{
+font-size:42px;
+font-weight:800;
+color:#2563eb;
+}
+
+.timeline{
+max-width:900px;
+margin:auto;
+}
+
+.timeline-item{
+background:white;
+padding:30px;
+margin-bottom:25px;
+border-left:6px solid #2563eb;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.timeline-item h3{
+margin-bottom:10px;
+}
+
+.company{
+color:#2563eb;
+font-weight:700;
+}
+
+.article-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.article{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.article h3{
+margin-bottom:12px;
+}
+
+.certifications{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.cert{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+font-weight:600;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.contact{
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+color:white;
+}
+
+.contact a{
+color:#93c5fd;
+text-decoration:none;
+}
+
+footer{
+padding:25px;
+text-align:center;
+background:#020617;
+color:white;
+}
+
+@media(max-width:900px){
+
+.hero-content,
+.about-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.nav-links{
+display:none;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Suraj Naik</div>
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#impact">Impact</a>
+<a href="#experience">Experience</a>
+<a href="#articles">Insights</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+
+<div>
+<h1>Suraj Naik</h1>
+<h2>Strategic Technical Program Manager</h2>
+
+<div class="tagline">
+Turning Strategy into Predictable Business Outcomes
+</div>
+
+<p>
+21+ years of experience leading enterprise transformation,
+cloud modernization, Agile at Scale, portfolio governance,
+and strategic technology programs across Banking,
+Cybersecurity, and SaaS organizations.
+</p>
+
+<div class="buttons">
+<a href="#" class="btn primary">Download Resume</a>
+<a href="https://linkedin.com" class="btn secondary">LinkedIn Profile</a>
+</div>
+</div>
+
+<div class="hero-card">
+<h3>Executive Snapshot</h3>
+<ul>
+<li>21+ Years Experience</li>
+<li>15+ Strategic Programs Managed</li>
+<li>200+ Engineers Influenced</li>
+<li>$5M+ Revenue Retention Impact</li>
+<li>SAFe, PMI-ACP, PMI-RMP Certified</li>
+<li>Banking, Cybersecurity & SaaS</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-grid">
+
+<div class="card">
+<h3>Who I Am</h3>
+
+<p>
+I help organizations transform business strategy into measurable
+outcomes through strong execution, governance, stakeholder alignment,
+and modern delivery practices.
+</p>
+
+<br>
+
+<p>
+My experience spans enterprise banking, cybersecurity, SaaS,
+platform modernization, Agile transformation, cloud adoption,
+and executive portfolio governance.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Core Expertise</h3>
+
+<div class="skills">
+<div class="skill">Technical Program Management</div>
+<div class="skill">Enterprise Transformation</div>
+<div class="skill">Portfolio Governance</div>
+<div class="skill">Agile & SAFe</div>
+<div class="skill">Cloud Modernization</div>
+<div class="skill">Executive Stakeholder Management</div>
+<div class="skill">Risk Management</div>
+<div class="skill">Delivery Leadership</div>
+<div class="skill">Digital Transformation</div>
+<div class="skill">AI-Enabled Delivery</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="impact">
+
+<div class="container">
+
+<h2 class="section-title">Business Impact Delivered</h2>
+
+<div class="metrics">
+
+<div class="metric-card">
+<div class="metric-number">90%</div>
+<h3>On-Time Milestone Achievement</h3>
+</div>
+
+<div class="metric-card">
+<div class="metric-number">40%</div>
+<h3>Reduction in Dependency Delays</h3>
+</div>
+
+<div class="metric-card">
+<div class="metric-number">$5M+</div>
+<h3>Revenue Retention Supported</h3>
+</div>
+
+<div class="metric-card">
+<div class="metric-number">200+</div>
+<h3>Engineers Across Programs</h3>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<div class="container">
+
+<h2 class="section-title">Professional Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Senior Technical Program Manager</h3>
+<div class="company">JPMorgan Chase</div>
+<p>
+Directed a portfolio of 15+ initiatives across 200+ engineers,
+improving milestone achievement from 65% to 90% through
+governance, planning, and executive alignment.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Transformation Lead</h3>
+<div class="company">EagleView Technologies</div>
+<p>
+Led enterprise Agile transformation across multiple Agile Release
+Trains, improving PI objective achievement from 65% to 85%.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Technical Program Manager</h3>
+<div class="company">Netsurion Technologies</div>
+<p>
+Turned around strategic cybersecurity programs, improving release
+predictability from 45% to 85% while supporting $5M+ revenue retention.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="articles">
+
+<div class="container">
+
+<h2 class="section-title">Thought Leadership & Insights</h2>
+
+<div class="article-grid">
+
+<div class="article">
+<h3>Why Agile Transformations Fail</h3>
+<p>Lessons from scaling Agile across enterprise organizations.</p>
+</div>
+
+<div class="article">
+<h3>Managing Dependencies at Scale</h3>
+<p>Practical approaches to improving delivery predictability.</p>
+</div>
+
+<div class="article">
+<h3>AI for Program Managers</h3>
+<p>How AI is transforming planning, governance, and reporting.</p>
+</div>
+
+<div class="article">
+<h3>From Projects to Product Operating Models</h3>
+<p>Driving sustainable value delivery through modern operating models.</p>
+</div>
+
+<div class="article">
+<h3>Executive Stakeholder Alignment</h3>
+<p>Techniques to improve decision-making and program outcomes.</p>
+</div>
+
+<div class="article">
+<h3>Cloud Modernization Governance</h3>
+<p>Balancing speed, risk, and strategic business priorities.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Certifications</h2>
+
+<div class="certifications">
+
+<div class="cert">PMI-ACP</div>
+<div class="cert">PMI-RMP</div>
+<div class="cert">SAFe Agilist</div>
+<div class="cert">CSPO</div>
+<div class="cert">CSM</div>
+<div class="cert">ICP-ACC</div>
+<div class="cert">DevOps Practitioner</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">Let's Connect</h2>
+
+<p>
+Interested in discussing Technical Program Management,
+Enterprise Transformation, Portfolio Governance,
+Agile at Scale, or Digital Transformation?
+</p>
+
+<br>
+
+<p>
+📧 suraj.v.naik@gmail.com
+</p>
+
+<p>
+🔗 LinkedIn Profile
+</p>
+
+<p>
+📍 Bengaluru, India | Open to Global Opportunities & Relocation
+</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Suraj Naik | Strategic Technical Program Manager
+</footer>
+
+</body>
+</html>
